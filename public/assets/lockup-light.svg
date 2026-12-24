@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 80" width="760" height="160" fill="none" role="img" aria-label="Halcyon Shadow">
+  <g transform="translate(8, 8) scale(0.64)">
+    <circle cx="50" cy="50" r="42" fill="#141B26"/>
+    <path d="M26 60C35 52 44 54 50 62C56 54 65 52 74 60C64 58 56 62 50 71C44 62 36 58 26 60Z" fill="#3B4D6B"/>
+    <path d="M22 47C33 36 43 39 50 50C57 39 67 36 78 47C67 44 58 49 50 59C42 49 33 44 22 47Z" fill="#FFFFFF"/>
+    <path d="M44 43C46 44 48 46 50 50C52 46 54 44 56 43C53 45 51 48 50 53C49 48 47 45 44 43Z" fill="#7DD3FC"/>
+  </g>
+  <text x="84" y="47" font-family="'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif" font-size="22" letter-spacing="3.5">
+    <tspan font-weight="700" fill="#141B26">HALCYON</tspan>
+    <tspan font-weight="400" fill="#475569"> SHADOW</tspan>
+  </text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" fill="none" role="img" aria-label="Halcyon Shadow — Calm Beacon">
+  <circle cx="50" cy="50" r="42" fill="#141B26"/>
+  <path d="M26 60C35 52 44 54 50 62C56 54 65 52 74 60C64 58 56 62 50 71C44 62 36 58 26 60Z" fill="#3B4D6B"/>
+  <path d="M22 47C33 36 43 39 50 50C57 39 67 36 78 47C67 44 58 49 50 59C42 49 33 44 22 47Z" fill="#FFFFFF"/>
+  <path d="M44 43C46 44 48 46 50 50C52 46 54 44 56 43C53 45 51 48 50 53C49 48 47 45 44 43Z" fill="#7DD3FC"/>
+</svg>
