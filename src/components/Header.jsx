@@ -31,7 +31,7 @@ export default function Header({ activePage = 'home' }) {
       <div className="max-w-6xl mx-auto px-5 sm:px-8 h-16 lg:h-[72px] flex items-center justify-between gap-4">
         <a
           href={withBase('')}
-          aria-label="Halcyon Shadow — Studio Overview"
+          aria-label="Halcyon Shadow, Studio Overview"
           className="inline-flex items-center min-h-[44px] py-1 shrink-0"
         >
           <CalmBeaconLockup />

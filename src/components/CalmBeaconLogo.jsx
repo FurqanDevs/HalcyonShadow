@@ -10,7 +10,7 @@ import React from 'react';
 export function CalmBeaconMark({ variant = 'default', className = 'w-10 h-10', decorative = false }) {
   const a11yProps = decorative
     ? { 'aria-hidden': true }
-    : { role: 'img', 'aria-label': 'Halcyon Shadow — Calm Beacon' };
+    : { role: 'img', 'aria-label': 'Halcyon Shadow: Calm Beacon' };
 
   if (variant === 'mono-light') {
     return (

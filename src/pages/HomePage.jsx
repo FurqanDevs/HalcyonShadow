@@ -4,10 +4,13 @@ import { CalmBeaconMark } from '../components/CalmBeaconLogo';
 import OperatingModelSection from '../components/OperatingModelSection';
 import RosterSection from '../components/RosterSection';
 import Roam50Showcase from '../components/Roam50Showcase';
-import { STUDIO_META, MISSION_STATEMENT } from '../data/studioData';
+import { STUDIO_META, MISSION_STATEMENT, TEAM_ROSTER } from '../data/studioData';
 import { withBase } from '../utils/paths';
 
 export default function HomePage() {
+  const totalAgentsLabel = String(TEAM_ROSTER.length).padStart(2, '0');
+  const gateCountLabel = String(TEAM_ROSTER.filter((a) => a.category === 'gate').length).padStart(2, '0');
+
   return (
     <>
       {/* 1. Studio Hero */}
@@ -91,16 +94,16 @@ export default function HomePage() {
                   <dt className="text-[11px] uppercase tracking-[0.1em] text-[#94A3B8]">Bench</dt>
                   <dd className="mt-1">
                     <span className="tnum font-display text-[20px] font-semibold text-white leading-none block">
-                      12
+                      {totalAgentsLabel}
                     </span>
-                    <span className="text-[12px] text-[#CBD5E1] mt-1 block">AI Specialists</span>
+                    <span className="text-[12px] text-[#CBD5E1] mt-1 block">AI Agents</span>
                   </dd>
                 </div>
                 <div>
                   <dt className="text-[11px] uppercase tracking-[0.1em] text-[#94A3B8]">Veto</dt>
                   <dd className="mt-1">
                     <span className="tnum font-display text-[20px] font-semibold text-[#FCD34D] leading-none block">
-                      03
+                      {gateCountLabel}
                     </span>
                     <span className="text-[12px] text-[#CBD5E1] mt-1 block">Release Gates</span>
                   </dd>
@@ -139,7 +142,7 @@ export default function HomePage() {
       {/* 3. Two-Speed Operating Model */}
       <OperatingModelSection />
 
-      {/* 4. Leadership & 12-Specialist Roster */}
+      {/* 4. Leadership & 13-Agent Roster */}
       <RosterSection />
 
       {/* 5. Featured Shipped Product (Roam50) */}
@@ -160,8 +163,8 @@ export default function HomePage() {
                 Why “Halcyon” and why “Shadow”?
               </h2>
               <p className="text-[15px] leading-[1.65] text-[#CBD5E1]">
-                From the winter-solstice kingfisher calming the sea to an agentic factory guided by
-                a human founder—explore the etymology and principles behind the studio.
+                From the winter-solstice kingfisher calming the sea to an agentic studio guided by a
+                human founder. Explore the etymology and principles behind Halcyon Shadow.
               </p>
             </div>
             <a

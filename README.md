@@ -2,7 +2,7 @@
 
 **Guided intelligence. Calm value.**
 
-Company and studio overview website for **Halcyon Shadow**, a human-led centaur product studio led by Founder & CEO **Furqan** alongside twelve specialized AI agents.
+Company and studio overview website for **Halcyon Shadow**, a human-led centaur product studio led by Founder & CEO **Furqan** alongside thirteen specialized AI agents. Built as a hands-on studio to learn, practice, and perfect applied AI skills by shipping real software.
 
 - **Live Studio Overview:** https://www.furqan.one/HalcyonShadow/
 - **About & Etymology:** https://www.furqan.one/HalcyonShadow/about/

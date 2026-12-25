@@ -52,7 +52,7 @@ export default function RosterSection() {
               id="roster-heading"
               className="font-display text-[26px] sm:text-[32px] font-semibold leading-[1.18] tracking-[-0.022em] text-white"
             >
-              One human helm. Twelve specialized AI agents.
+              One human helm. Thirteen specialized AI agents.
             </h2>
             {/* Claire Clause Gate Condition 2: Prominent, unmistakable disclosure above the grid */}
             <p className="text-[15px] leading-[1.65] text-[#CBD5E1] max-w-[65ch]">
@@ -61,7 +61,7 @@ export default function RosterSection() {
           </div>
         </div>
 
-        {/* Tier 1: Elevated Human Executive Helm Band (Never flattened into the 12-agent grid) */}
+        {/* Tier 1: Elevated Human Executive Helm Band (Never flattened into the 13-agent grid) */}
         <article
           aria-label="Founder and CEO Furqan"
           className="bg-[#1A2332] border border-hairline border-l-2 border-l-[#7DD3FC] p-6 sm:p-8 lg:p-10 mb-10"
@@ -104,14 +104,14 @@ export default function RosterSection() {
         {/* Filter Bar */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
           <p className="text-[13px] font-medium uppercase tracking-[0.1em] text-[#94A3B8]">
-            AI Specialist Bench{' '}
+            AI Agent Bench{' '}
             <span className="tnum text-[#CBD5E1] ml-1">
               ({visibleAgents.length} of {totalAgents})
             </span>
           </p>
           <div
             role="group"
-            aria-label="Filter AI specialists by role"
+            aria-label="Filter AI agents by role"
             className="flex flex-wrap gap-2"
           >
             {ROSTER_FILTERS.map((filter) => {
@@ -136,20 +136,20 @@ export default function RosterSection() {
             })}
           </div>
           <p className="sr-only" aria-live="polite" aria-atomic="true">
-            Showing {visibleAgents.length} of {totalAgents} AI specialists
+            Showing {visibleAgents.length} of {totalAgents} AI agents
           </p>
         </div>
 
-        {/* Tier 2: Hairline-Divided 12-Specialist Architectural Ledger */}
+        {/* Tier 2: Hairline-Divided 13-Agent Architectural Ledger */}
         {visibleAgents.length === 0 ? (
           <div className="bg-[#141B26] border border-hairline p-8 text-center space-y-4">
-            <p className="text-[15px] text-[#CBD5E1]">No specialists match the selected filter.</p>
+            <p className="text-[15px] text-[#CBD5E1]">No agents match the selected filter.</p>
             <button
               type="button"
               onClick={() => setActiveFilter('all')}
               className="min-h-[44px] px-4 rounded-sm bg-[#1A2332] text-white border border-[#7DD3FC] text-[13px] font-semibold"
             >
-              Show all {totalAgents} specialists
+              Show all {totalAgents} agents
             </button>
           </div>
         ) : (
@@ -224,17 +224,42 @@ export default function RosterSection() {
               </article>
             );
           })}
-          {visibleAgents.length === 8 && (
+          {visibleAgents.length === totalAgents && (
+            <aside
+              aria-label="Practice through production"
+              className="flex flex-col justify-between bg-[#0B101B] p-6 sm:p-7 md:col-span-1 lg:col-span-2 text-[#94A3B8]"
+            >
+              <div className="space-y-3">
+                <span className="tnum text-[11px] font-semibold uppercase tracking-[0.12em] text-[#7DD3FC] block">
+                  Practice Through Production
+                </span>
+                <p className="text-[14px] leading-[1.68] text-[#CBD5E1] max-w-[48ch]">
+                  Every agent pairs with Orchestrator 01 and ships through Release Gates 09, 10,
+                  and 11 under CEO Furqan. Halcyon Shadow runs as an active studio to practice
+                  applied AI craft on real software.
+                </p>
+              </div>
+              <p className="tnum mt-5 pt-4 border-t border-hairline text-[12px] text-[#94A3B8]">
+                01 Human CEO · {String(totalAgents).padStart(2, '0')} AI Agents · 03 Release Gates
+              </p>
+            </aside>
+          )}
+          {visibleAgents.length === 9 && (
             <div
               aria-hidden="true"
-              className="hidden lg:flex flex-col justify-between bg-[#0B101B] p-7 text-[#94A3B8]"
+              className="hidden md:flex lg:hidden flex-col justify-between bg-[#0B101B] p-6 sm:p-7 text-[#94A3B8]"
             >
-              <span className="tnum text-[11px] font-semibold uppercase tracking-[0.12em] text-[#94A3B8]">
-                Studio Discipline
-              </span>
-              <p className="text-[13px] leading-[1.65] max-w-[28ch]">
-                All 8 build specialists pair with Orchestrator 01 and ship through Release Gates
-                09–11 under CEO Furqan.
+              <div className="space-y-3">
+                <span className="tnum text-[11px] font-semibold uppercase tracking-[0.12em] text-[#94A3B8] block">
+                  Studio Discipline
+                </span>
+                <p className="text-[13px] leading-[1.65] max-w-[30ch]">
+                  All 9 build and craft specialists pair with Orchestrator 01 and ship through
+                  Release Gates 09, 10, and 11 under CEO Furqan.
+                </p>
+              </div>
+              <p className="tnum mt-5 pt-4 border-t border-hairline text-[12px] text-[#94A3B8]">
+                09 Specialists · 03 Release Gates
               </p>
             </div>
           )}

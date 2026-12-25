@@ -23,9 +23,9 @@ export default function OperatingModelSection() {
               Two speeds, matched to blast radius.
             </h2>
             <p className="mt-3 text-[16px] leading-[1.65] text-[#CBD5E1] max-w-[58ch]">
-              Not every personal tool needs an enterprise committee—and no public launch should skip
-              security, privacy, or QA. Nora Northstar selects the speed up front so rigor matches
-              stakes.
+              Not every personal tool needs an enterprise committee, and no public launch should
+              skip security, privacy, or QA. Nora Northstar chooses the speed up front so rigor
+              matches the stakes.
             </p>
           </div>
         </div>
@@ -93,7 +93,7 @@ export default function OperatingModelSection() {
         {/* Studio Discipline Rule */}
         <p className="mt-5 text-[13px] leading-relaxed text-[#94A3B8]">
           Artifacts over endless threads. Security, Privacy &amp; Governance, and QA Release Gates
-          can block critical risks—only CEO Furqan can override a gate.
+          can block critical risks. Only CEO Furqan can override a gate.
         </p>
       </div>
     </section>

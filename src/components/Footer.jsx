@@ -21,8 +21,9 @@ export default function Footer() {
                 <p className="text-[13px] text-[#7DD3FC] mt-1">{STUDIO_META.motto}</p>
               </div>
             </div>
-            <p className="text-[13px] text-[#94A3B8] max-w-[44ch] leading-relaxed">
-              {STUDIO_META.founded} · Led by Furqan, Founder &amp; CEO.
+            <p className="text-[13px] text-[#94A3B8] max-w-[46ch] leading-relaxed">
+              {STUDIO_META.founded} · An active studio where Founder &amp; CEO Furqan practices and
+              ships human-guided AI software.
             </p>
           </div>
 
@@ -88,8 +89,8 @@ export default function Footer() {
             © 2026 {STUDIO_META.name} · Founded and operated by Furqan.
           </p>
           <p>
-            The twelve Halcyon Shadow specialists are AI software agents, not human employees, and
-            do not provide licensed legal, medical, or financial advice.
+            The thirteen named Halcyon Shadow agents are AI software agents, not human employees,
+            and do not provide licensed legal, medical, or financial advice.
           </p>
           <p>
             Privacy: This static site uses no cookies, no analytics, and collects no personal data.
