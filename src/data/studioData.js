@@ -13,13 +13,16 @@ export const STUDIO_META = Object.freeze({
   heroEyebrow: 'Guided intelligence. Calm value.',
   heroHeadline: 'Human ingenuity leading machine architecture.',
   heroSubheadline:
-    'Halcyon Shadow is a human-led centaur product studio where Founder & CEO Furqan works alongside thirteen specialized AI agents across product, design, engineering, editorial craft, data, security, governance, and QA. Built as a hands-on studio to learn, practice, and sharpen applied AI craft by shipping real software.',
+    'Halcyon Shadow™ is a human-led centaur product studio where Founder & CEO Furqan works alongside thirteen specialized AI agents across product, design, engineering, editorial craft, data, security, governance, and QA. Built as a hands-on studio to learn, practice, and sharpen applied AI craft by shipping real software.',
   parentSiteUrl: 'https://www.furqan.one',
   githubUrl: 'https://github.com/FurqanDevs',
   repoUrl: 'https://github.com/FurqanDevs/HalcyonShadow',
   githubPrivacyUrl:
     'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement',
 });
+
+export const TRADEMARK_NOTICE =
+  'Halcyon Shadow™, the Calm Beacon™ emblem, and Roam50™ are trademarks of Furqan.';
 
 export const MISSION_STATEMENT = Object.freeze({
   eyebrow: 'Studio Mission',
@@ -257,7 +260,7 @@ export const SHIPPED_WORK = Object.freeze({
 });
 
 export const ABOUT_CONTENT = Object.freeze({
-  eyebrow: 'About Halcyon Shadow · Winter Solstice · December 2026',
+  eyebrow: 'About Halcyon Shadow™ · Winter Solstice · December 2026',
   headline: 'Built for calm value in an age of noise.',
   etymology: [
     {
@@ -326,7 +329,7 @@ export const ABOUT_CONTENT = Object.freeze({
     id: 'calm-beacon',
     numeral: 'IV.',
     shortTitle: 'The Calm Beacon',
-    eyebrow: 'The Emblem · Calm Beacon',
+    eyebrow: 'The Emblem · Calm Beacon™',
     heading: 'Four flat primitives, zero visual noise',
     description:
       'Our official mark, Calm Beacon, depicts a symmetrical luminous wing gliding cleanly above its softened shadow echo inside a Deep Shadow disc. Built from four flat geometric primitives with zero drop shadows, gradients, or rotation, it represents human clarity guiding quiet agentic execution at every scale from a 16px favicon to a studio monograph.',

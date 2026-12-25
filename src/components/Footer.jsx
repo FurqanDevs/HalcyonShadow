@@ -2,7 +2,7 @@ import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { CalmBeaconMark } from './CalmBeaconLogo';
 import { withBase } from '../utils/paths';
-import { STUDIO_META, SHIPPED_WORK } from '../data/studioData';
+import { STUDIO_META, SHIPPED_WORK, TRADEMARK_NOTICE } from '../data/studioData';
 
 export default function Footer() {
   return (
@@ -83,11 +83,12 @@ export default function Footer() {
           </nav>
         </div>
 
-        {/* Legal, Responsible AI & Privacy Colophon (Claire Clause Gate Condition 4) */}
+        {/* Legal, IP, Responsible AI & Privacy Colophon (Claire Clause Gate Condition 4) */}
         <div className="pt-8 space-y-2.5 text-[12px] leading-relaxed text-[#94A3B8]">
           <p className="text-[#CBD5E1]">
             © 2026 {STUDIO_META.name} · Founded and operated by Furqan.
           </p>
+          <p>{TRADEMARK_NOTICE}</p>
           <p>
             The thirteen named Halcyon Shadow agents are AI software agents, not human employees,
             and do not provide licensed legal, medical, or financial advice.

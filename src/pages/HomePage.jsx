@@ -60,7 +60,7 @@ export default function HomePage() {
                 </div>
                 <div className="px-6 py-4 border-t border-hairline text-center space-y-1">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#F8FAFC]">
-                    Calm Beacon
+                    Calm Beacon™
                   </p>
                   <p className="tnum text-[11px] uppercase tracking-[0.12em] text-[#94A3B8]">
                     {STUDIO_META.foundedShort}
